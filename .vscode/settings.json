@@ -1,0 +1,17 @@
+{
+    "editor.wordWrap": "bounded",
+    "editor.defaultFormatter": "vscode.json-language-features",
+    "editor.formatOnSave": true,
+    "workbench.colorTheme": "Abyss",
+    "editor.mouseWheelZoom": true,
+    "editor.formatOnPaste": true,
+    "editor.allowVariableFontsInAccessibilityMode": true,
+    "editor.autoIndentOnPaste": true,
+    "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+    "editor.codeActions.triggerOnFocusChange": true,
+    "editor.columnSelection": true,
+    "editor.definitionLinkOpensInPeek": true,
+    "editor.experimental.asyncTokenizationLogging": true,
+    "editor.gotoLocation.alternativeTypeDefinitionCommand": "editor.action.peekDeclaration",
+    "editor.hideCursorInOverviewRuler": true
+}
